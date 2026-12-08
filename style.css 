@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b1a2a; /* Глубокий синий фон */
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+header h1 { 
+    color: #4db8ff; /* Голубой заголовок */
+    margin-bottom: 5px;
+}
+.date-text { 
+    font-size: 1.1em; 
+    color: #a0c4e8; 
+    margin-bottom: 30px;
+}
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.card {
+    background-color: #172b3f; /* Графитовые карточки */
+    border: 1px solid #2a4a6b;
+    border-radius: 10px;
+    padding: 15px;
+    min-width: 140px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+.card h2 { 
+    font-size: 1em; 
+    color: #7ba7cc; 
+    margin-top: 0; 
+    text-transform: uppercase;
+}
+.card p { 
+    font-size: 1.6em; 
+    font-weight: bold; 
+    margin: 10px 0 0 0; 
+    color: #4db8ff;
+}
+.forecast {
+    background-color: #172b3f;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 auto 30px auto;
+    max-width: 600px;
+    border-left: 4px solid #4db8ff; /* Акцентная полоса */
+    text-align: left;
+}
+.forecast h2 {
+    font-size: 1.2em;
+    color: #7ba7cc;
+}
+.forecast p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #e6f1ff;
+}
+footer { 
+    color: #5a7d9e; 
+    font-size: 0.9em; 
+    margin-top: 40px; 
+}
